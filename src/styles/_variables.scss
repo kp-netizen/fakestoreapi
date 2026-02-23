@@ -1,0 +1,39 @@
+// Цвета
+$color-primary: #2563eb;
+$color-primary-hover: #1d4ed8;
+
+
+
+$color-primary: #812c6e;
+$color-primary-hover: #662053;
+
+$color-text: #1f2937;
+$color-text-muted: #6b7280;
+$color-bg: #ffffff;
+$color-bg-alt: #f9fafb;
+$color-border: #e5e7eb;
+$color-white: #ffffff;
+
+// Типографика
+$font-family:
+  system-ui,
+  -apple-system,
+  "Segoe UI",
+  Roboto,
+  sans-serif;
+$font-size-base: 1.6rem; // 16px при базисе 10px
+$line-height-base: 1.5;
+
+// Отступы и сетка (1em от контекста шрифта)
+$spacing-unit: 0.8em;
+$container-max: 95vw;
+$header-height: 6.4em;
+$footer-height: 8em;
+
+// Брейкпоинты (в px для медиа-запросов)
+$breakpoint-xl: 1279px;
+$breakpoint-md: 767px;
+$breakpoint-lg: 1023px;
+
+
+$gap: 1em

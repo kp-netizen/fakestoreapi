@@ -1,0 +1,115 @@
+@use "../../styles" as *;
+.product-detail {
+	height: 100%;
+
+
+	&__back-btn {
+		font-size: 2rem;
+		font-weight: 500;
+		color: var(--accent, #2563eb);
+		background: none;
+		border: none;
+		cursor: pointer;
+		transition: opacity 0.2s;
+	
+		@include desktop-hover() {
+			opacity: 0.8;
+		}
+
+	}
+
+	&__container {
+		@include container();
+		width: 100%;
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		align-items: stretch;
+		gap: $gap;
+
+		@include tablet {
+			grid-template-columns: repeat(1, 1fr);
+		}
+	}
+
+	&__header {
+		@include box();
+		grid-column: span 3 / span 3;
+		display: grid;
+		grid-template-columns: 2em 1fr 2em;
+		gap: 2em;
+		width: 100%;
+
+		@include tablet {
+			grid-column: span 1 / span 1;
+		}
+	}
+
+	&__cover {
+		@include box();
+		position: relative;
+		overflow: hidden;
+		grid-row-start: 2;
+		background: linear-gradient(145deg, #f8fafc 0%, #f1f5f9 100%);
+
+		@include tablet {
+			aspect-ratio: 16 / 9;
+			grid-column: span 1 / span 1;
+		}
+
+		@include mobile {
+			aspect-ratio: 1 / 1;
+		}
+	}
+
+	&__content {
+		@include box();
+		display: flex;
+		grid-column: span 2 / span 2;
+		padding: 2em;
+		flex-direction: column;
+		gap: 1em;
+
+		@include tablet {
+			grid-column: span 1 / span 1;
+		}
+	}
+
+	&__image {
+		width: 100%;
+		height: 100%;
+		object-fit: contain;
+		padding: 2.4em;
+	}
+	
+
+	&__title {
+		font-size: 2rem;
+		text-align: center;
+		font-weight: 700;
+		color: $color-text;
+
+		@include mobile {
+			font-size: 1.4rem;
+		}
+	}
+	&__rating {
+		font-size: 1.5rem;
+	}
+
+	&__price {
+		font-size: 2.5rem;
+		font-weight: 700;
+		color: $color-text;
+		margin-left: auto;
+		margin-top: auto;
+	}
+	&__description {
+		color: #64748b;
+		font-size: 1.8rem;
+	}
+	&__category {
+		font-size: 1.2rem;
+		color: $color-text;
+	}
+
+}

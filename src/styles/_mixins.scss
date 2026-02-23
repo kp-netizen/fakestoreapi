@@ -1,0 +1,60 @@
+@use "variables" as *;
+
+@mixin container() {
+  max-width: $container-max;
+  width: 100%;
+  margin: 0 auto;
+}
+
+@mixin box() {
+  background-color: $color-white;
+  border-radius: 1.2em;
+  padding: 1em 2em;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+
+  @include mobile {
+    padding: 1em 1.5em;
+  }
+}
+
+
+
+
+@mixin flex($row: row, $wrap: wrap, $justify: center, $align: center) {
+  display: flex;
+  flex-flow: $row $wrap;
+  align-items: $align;
+  justify-content: $justify;
+}
+
+@mixin response($size) {
+  @media only screen and (max-width: $size) {
+      @content;
+  }
+}
+@mixin laptop() {
+  @include response($breakpoint-xl) {
+      @content;
+  }
+}
+
+@mixin tablet() {
+  @include response($breakpoint-lg) {
+      @content;
+  }
+}
+
+@mixin mobile() {
+  @include response($breakpoint-md) {
+      @content;
+  }
+}
+
+
+@mixin desktop-hover() {
+  @media only screen and (min-width: $breakpoint-lg) {
+      &:hover {
+          @content;
+      }
+  }
+}

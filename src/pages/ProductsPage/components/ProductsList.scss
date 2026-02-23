@@ -1,0 +1,25 @@
+@use "../../../styles" as *;
+
+.products-list {
+	width: 100%;
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 1em;
+
+	@include laptop {
+		grid-template-columns: repeat(3, 1fr);
+	}
+
+	@include tablet {
+		grid-template-columns: repeat(2, 1fr);
+	}
+
+	@include mobile {
+		grid-template-columns: repeat(1, 1fr);
+	}
+
+
+	&__card {
+		display: flex;
+	}
+}

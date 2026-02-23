@@ -1,0 +1,26 @@
+.rating {
+	display: flex;
+	align-items: center;
+	gap: 0.8em;
+	font-size: 1rem;
+
+	&__stars {
+		display: inline-flex;
+		gap: 0.2em;
+	}
+	
+	&__star {
+		color: #e2e8f0;
+		transition: color 0.2s ease;
+	
+		&--filled {
+			color: #fbbf24;
+		}
+	}
+	
+	&__count {
+		color: #94a3b8;
+	}
+	
+}
+

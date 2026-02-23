@@ -1,0 +1,41 @@
+@use "../../../../styles" as *;
+
+.profile {
+	display: flex;
+	flex-direction: column;
+	gap: 2em;
+
+	&__title {
+		font-weight: 700;
+	}
+
+	&__grid {
+		display: grid;
+		gap: 1em;
+	}
+
+	&__field {
+		display: flex;
+		flex-direction: column;
+		gap: 0.25em;
+	}
+	
+	&__label {
+		font-size: 1.4rem;
+		color: $color-text-muted;
+	}
+	
+	&__value {
+		text-transform: capitalize;
+		font-size: 1.6rem;
+		font-weight: 500;
+		color: $color-text;
+	}
+
+
+	&__btn {
+		width: 100%;
+		align-self: flex-start;
+	}
+	
+}

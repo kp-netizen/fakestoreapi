@@ -1,0 +1,79 @@
+@use "../../styles" as *;
+
+.account-page {
+	@include container();
+	display: flex;
+	flex-direction: column;
+	gap: 2em;
+	height: 100%;
+
+	&__container {
+		flex-direction: column;
+		width: 100%;
+		display: grid;
+		grid-template-columns: repeat(6, 1fr);
+		gap: 0.8em;
+
+		@include mobile {
+			grid-template-columns: repeat(1, 1fr);
+		}
+	}
+	
+	&__welcome {
+		@include box();
+		grid-column: span 6;
+
+		@include mobile {
+			grid-column: span 1;
+		}
+	}
+
+	&__title {
+		font-size: 2rem;
+		
+	}
+
+	&__profile {
+		grid-column: span 1;
+
+		@include laptop {
+			grid-column: span 2;
+		}
+		@include mobile {
+			grid-column: span 1;
+		}
+	}
+
+	&__orders {
+		grid-column: span 5;
+		@include laptop {
+			grid-column: span 4;
+		}
+		@include mobile {
+			grid-column: span 1;
+		}
+	}
+	
+
+	
+	&__greeting {
+		font-size: 1.6rem;
+		color: $color-text-muted;
+		margin: 0;
+
+		span {
+			color: $color-primary;
+			font-weight: 600;
+			text-transform: capitalize;
+		}
+	}
+	
+	&__section {
+		@include box();
+		display: flex;
+		flex-direction: column;
+		gap: 1.5em;
+	}
+	
+}
+

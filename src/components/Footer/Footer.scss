@@ -1,0 +1,22 @@
+@use "../../styles" as *;
+
+.footer {
+  display: flex;
+  align-items: center;
+  margin-bottom: $gap;
+
+  &__inner {
+    @include container();
+    @include box();
+    width: 100%;
+    height: 5em;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__copy {
+    font-size: 0.875rem;
+    color: $color-text-muted;
+  }
+}

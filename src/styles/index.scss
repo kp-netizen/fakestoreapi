@@ -1,0 +1,4 @@
+// Единая точка входа: переменные и миксины в одном модуле.
+// В компонентах: @use "styles" as *; или @use "../../styles" as *;
+@forward "variables";
+@forward "mixins";

@@ -1,0 +1,98 @@
+@use "../../styles" as *;
+
+.auth-form {
+	display: flex;
+	flex-direction: column;
+	gap: 1.2em;
+	width: 100%;
+	max-width: 32em;
+	margin: 0 auto;
+
+	&__demo {
+		padding: 0.8em 1em;
+		background-color: rgba(37, 99, 235, 0.08);
+		border: 0.1em solid rgba(37, 99, 235, 0.2);
+		border-radius: 0.6em;
+	}
+
+	&__demo-title {
+		display: block;
+		font-size: 1.2rem;
+		color: $color-text-muted;
+		margin-bottom: 0.4em;
+	}
+
+	&__demo-list {
+		margin: 0;
+		padding-left: 1.2em;
+		display: flex;
+		flex-direction: column;
+		gap: 0.2em;
+	}
+
+	&__demo-item {
+		list-style: disc;
+	}
+
+	&__demo-btn {
+		font-family: $font-family;
+		font-size: 1.3rem;
+		color: $color-primary;
+		background: none;
+		border: none;
+		padding: 0;
+		cursor: pointer;
+		text-align: left;
+		text-decoration: underline;
+		text-underline-offset: 0.15em;
+	}
+
+	&__field {
+		display: flex;
+		flex-direction: column;
+		gap: 0.4em;
+	}
+
+	&__label {
+		font-size: 1.4rem;
+		font-weight: 600;
+		color: $color-text;
+	}
+
+	&__input {
+		font-family: $font-family;
+		font-size: 1.2rem;
+		line-height: $line-height-base;
+		padding: 0.6em 1em;
+		border: 0.1em solid $color-border;
+		border-radius: 0.6em;
+		background-color: $color-bg;
+		color: $color-text;
+		transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+		&::placeholder {
+			color: $color-text-muted;
+		}
+
+		&:focus {
+			outline: none;
+			border-color: $color-primary;
+			box-shadow: 0 0 0 0.2em rgba(37, 99, 235, 0.2);
+		}
+
+		&:disabled {
+			opacity: 0.7;
+			cursor: not-allowed;
+		}
+	}
+
+	&__error {
+		font-size: 1.2rem;
+		color: #dc2626;
+	}
+
+	&__submit {
+		height: 3em;
+		width: 100%;
+	}
+}

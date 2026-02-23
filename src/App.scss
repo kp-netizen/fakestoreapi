@@ -1,0 +1,22 @@
+@use "styles" as *;
+
+.App {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  align-self: stretch;
+  position: relative;
+
+  &__page {
+    flex: 1;
+    width: 100%;
+    min-height: 100%;
+    padding-top: $gap;
+    padding-bottom: $gap;
+  }
+}

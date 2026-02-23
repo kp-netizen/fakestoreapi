@@ -1,0 +1,19 @@
+@use "variables" as *;
+@use "mixins" as *;
+@use "reset";
+
+@use "../components/Header/Header.scss";
+@use "../components/Footer/Footer.scss";
+@use "../components/Card/Card.scss";
+
+@use "../App.scss";
+
+
+html {
+	font-size: 10px;
+
+	@include response(1440px) {
+		// font-size: calc(100vw / 1440 * 10);
+	}
+
+}

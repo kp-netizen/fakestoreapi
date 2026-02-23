@@ -1,0 +1,48 @@
+@use "../../styles" as *;
+
+.products-page {
+	@include container();
+
+    display: flex;
+    flex-direction: column;
+	gap: $gap;
+	height: 100%;
+
+	&__header {
+		@include box();
+	}
+
+	&__title {
+		font-size: 2rem;
+		font-weight: 700;
+		color: $color-text;
+	}
+	&__section {
+		display: flex;
+		gap: $gap;
+		flex: 1;
+		
+		@include tablet {
+			flex-direction: column;
+		}
+	}
+	&__filters {
+		position: relative;
+		width: 20%;
+		@include tablet {
+			width: 100%;
+		}
+	}
+	&__content {
+		width: 80%;
+		@include tablet {
+			width: 100%;
+		}
+	}
+
+	&__error {
+		color: red;
+		text-align: center;
+		font-size: 2rem;
+	}
+}
